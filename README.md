@@ -1,273 +1,87 @@
 <div align="center">
 
-# Shweta Jaiswal
+<!-- Reliable Dark Terminal Banner -->
+<a href="https://github.com/2004shweta">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00D4FF&background=0D1117&center=true&vCenter=true&width=850&height=90&lines=Shweta+Jaiswal+%7C+Cloud+%26+AI+Infra+Engineer;AWS+%E2%80%A2+Terraform+%E2%80%A2+Docker+%E2%80%A2+Linux+%E2%80%A2+CI%2FCD;GenAI+%E2%80%A2+LLMs+%E2%80%A2+RAG+%E2%80%A2+Embeddings+%E2%80%A2+pgvector" alt="Shweta Jaiswal - Cloud & AI Infrastructure Engineer" />
+</a>
 
-```text
-> Backend Engineer in progress.
-> Designing APIs. Building distributed systems.
-> Working with data, AI, and infrastructure.
-```
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shwetajaiswal2004/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/jaiswalshweta)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jaiswalshweta021@gmail.com)
+[![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK_(CLOUD_%7C_DEVOPS_%7C_AI_INFRA)-00d4ff?style=for-the-badge&labelColor=0d1117)](mailto:jaiswalshweta021@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff)](https://www.linkedin.com/in/shwetajaiswal2004/)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff5555)](mailto:jaiswalshweta021@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode_400%2B-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa116)](https://leetcode.com/u/jaiswalshweta)
 
 </div>
 
 ---
 
-## `$ whoami`
+## 💻 `$ whoami`
 
-```java
-public final class Shweta {
-
-    private static final String ROLE =
-            "Backend Engineer";
-
-    private static final String FOCUS =
-            "Scalable Backend & AI Systems";
-
-    private static final String[] INTERESTS = {
-        "Backend Engineering",
-        "Distributed Systems",
-        "REST APIs",
-        "System Design",
-        "Databases",
-        "AI / RAG Systems",
-        "Cloud & DevOps"
-    };
-
-    private static final String CURRENT_STACK =
-            "Java + Python + PostgreSQL + Docker + AWS";
-
-    public void execute() {
-        while (true) {
-            design();
-            build();
-            test();
-            debug();
-            optimize();
-            learn();
-        }
-    }
-}
+```yaml
+engineer: Shweta Jaiswal
+focus:
+  - Cloud Infrastructure & AWS Architecture (EC2, VPC, S3, IAM, ECR)
+  - Infrastructure as Code (Terraform) & GitHub Actions CI/CD
+  - GenAI, LLM Integration, RAG Pipelines, Embeddings & pgvector
+  - Containerized Backend Systems (Java / Spring Boot, Python / FastAPI)
+  - Linux Server Administration, Nginx & Networking (TCP/IP, DNS, HTTP)
+mission: "Turning manual deployments into reproducible, automated cloud & AI workflows."
+status: "Actively interviewing for Cloud, DevOps, AI Infra, SRE & Backend roles (Open to relocation)"
 ```
 
 ---
 
-## `$ neofetch`
+## 🏗️ Featured Cloud, AI & Systems Architecture
 
-```text
-┌──────────────────────────────────────────────┐
-│ SHWETA@GITHUB                                │
-├──────────────────────────────────────────────┤
-│ Role       : Backend Engineer                │
-│ Degree     : B.Tech CSE · 2026               │
-│ Focus      : Backend · AI · Distributed Sys  │
-│ Languages  : Java · Python · JavaScript      │
-│ Databases  : PostgreSQL · MySQL · MongoDB    │
-│ Cloud      : AWS                             │
-│ DevOps     : Docker · GitHub Actions         │
-│ AI         : RAG · LangChain · Hugging Face  │
-│ Retrieval  : BM25 · Vector Search · pgvector │
-│ Messaging  : RabbitMQ                        │
-│ Status     : Building & learning             │
-└──────────────────────────────────────────────┘
-```
+| System | Architecture & Engineering Impact | Core Stack |
+| :--- | :--- | :--- |
+| **🤖 Enterprise AI Knowledge Platform (RAG)** | Built a containerized GenAI & LLM integration platform featuring document chunking, vector embeddings, hybrid retrieval (BM25 + semantic search), and PostgreSQL (`pgvector`) for low-latency AI responses. | `Python` `FastAPI` `LLMs` `GenAI` `LangChain` `Embeddings` `pgvector` `Docker` |
+| **☁️ Modular AWS IaC Automation** | Provisioned a multi-tier AWS network (VPC, 4 public/private subnets, IGW, 2 route tables) using reusable Terraform modules with a 2-stage GitHub Actions CI pipeline (`fmt` & `validate`). | `Terraform` `AWS VPC` `GitHub Actions` `IAM` |
+| **⚡ Containerized Payment Service** | Engineered and deployed a fault-tolerant payment backend with asynchronous event processing, caching, and automated Docker image builds pushed to AWS ECR and deployed on EC2. | `Java 17` `Spring Boot` `Docker` `Redis` `RabbitMQ` `AWS EC2/ECR` |
+| **🐧 Linux & Nginx Availability Lab** | Configured Ubuntu server administration workflows, Nginx lifecycle management via `systemctl`, and automated HTTP failure diagnostics using `curl`. | `Ubuntu Linux` `Nginx` `Bash` `TCP/IP` `DNS` |
 
 ---
 
-## `$ cat tech-stack`
+## ⚙️ Tech Stack
 
-### `languages`
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp" />
+| Layer | Technologies |
+| :--- | :--- |
+| **AI, LLMs & GenAI** | ![GenAI](https://img.shields.io/badge/GenAI_%26_LLMs-0d1117?style=flat-square&logo=openai&logoColor=bd93f9) ![RAG](https://img.shields.io/badge/RAG_%26_Embeddings-0d1117?style=flat-square&logo=databricks&logoColor=ff79c6) ![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=50fa7b) ![pgvector](https://img.shields.io/badge/pgvector-0d1117?style=flat-square&logo=postgresql&logoColor=8be9fd) ![AI APIs](https://img.shields.io/badge/AI_Integration-0d1117?style=flat-square&logo=fastapi&logoColor=00d4ff) |
+| **Cloud & IaC** | ![AWS](https://img.shields.io/badge/AWS_(EC2%7CS3%7CVPC%7CIAM%7CECR)-0d1117?style=flat-square&logo=amazonaws&logoColor=ff9900) ![Terraform](https://img.shields.io/badge/Terraform-0d1117?style=flat-square&logo=terraform&logoColor=bd93f9) |
+| **Containers & CI/CD** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ed) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=8be9fd) ![Kubernetes](https://img.shields.io/badge/Kubernetes_(Learning)-0d1117?style=flat-square&logo=kubernetes&logoColor=326ce5) |
+| **OS & Networking** | ![Ubuntu](https://img.shields.io/badge/Ubuntu_Linux-0d1117?style=flat-square&logo=ubuntu&logoColor=e95420) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=50fa7b) ![Nginx](https://img.shields.io/badge/Nginx-0d1117?style=flat-square&logo=nginx&logoColor=009639) ![Networking](https://img.shields.io/badge/TCP/IP_%7C_DNS_%7C_HTTP-0d1117?style=flat-square&logo=cloudflare&logoColor=f38020) |
+| **Backend & Data** | ![Java](https://img.shields.io/badge/Java_%7C_Spring_Boot-0d1117?style=flat-square&logo=springboot&logoColor=6db33f) ![Python](https://img.shields.io/badge/Python_%7C_FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1) ![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=ff5555) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0d1117?style=flat-square&logo=rabbitmq&logoColor=ff6600) |
 
-### `backend & APIs`
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi" />
-
-`REST APIs` · `JWT` · `Authentication & Authorization` · `API Design` · `Async Processing`
-
-### `databases & data`
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
-
-`PostgreSQL` · `pgvector` · `MySQL` · `MongoDB` · `Redis` · `SQL` · `Database Indexing`
-
-### `AI / LLM Engineering`
-
-<img src="https://skillicons.dev/icons?i=python" />
-
-`RAG` · `LangChain` · `Hugging Face` · `Embeddings` · `Vector Search` · `BM25`
-
-`Hybrid Search` · `Cross-Encoder Reranking` · `LLM Applications` · `Prompt Engineering`
-
-### `DevOps & Infrastructure`
-
-<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,linux" />
-
-`Docker` · `Docker Compose` · `GitHub Actions` · `AWS EC2` · `CI/CD` · `Linux`
-
-### `Messaging & Distributed Systems`
-
-`RabbitMQ` · `Asynchronous Processing` · `Event-Driven Architecture` · `Microservices`
+</div>
 
 ---
 
-## `$ tree ./engineering`
-
-```text
-engineering
-│
-├── backend
-│   ├── Java
-│   ├── Spring Boot
-│   ├── Python
-│   ├── FastAPI
-│   ├── Node.js
-│   ├── REST APIs
-│   ├── JWT Authentication
-│   └── API Design
-│
-├── databases
-│   ├── PostgreSQL
-│   ├── MySQL
-│   ├── MongoDB
-│   ├── Redis
-│   ├── SQL Optimization
-│   ├── Indexing
-│   └── pgvector
-│
-├── ai-engineering
-│   ├── RAG
-│   ├── LangChain
-│   ├── Hugging Face
-│   ├── Embeddings
-│   ├── Vector Search
-│   ├── BM25
-│   ├── Hybrid Retrieval
-│   └── Reranking
-│
-├── distributed-systems
-│   ├── RabbitMQ
-│   ├── Async Processing
-│   ├── Microservices
-│   ├── Caching
-│   └── Event-Driven Architecture
-│
-├── cloud-devops
-│   ├── AWS
-│   ├── EC2
-│   ├── Docker
-│   ├── Docker Compose
-│   ├── GitHub Actions
-│   ├── CI/CD
-│   └── Linux
-│
-└── fundamentals
-    ├── DSA
-    ├── OOP
-    ├── DBMS
-    ├── Operating Systems
-    ├── Computer Networks
-    └── System Design
-```
-
----
-
-## `$ git log --oneline --achievements`
-
-```text
-2026  → Built and deployed production-oriented backend services
-2026  → Built an Enterprise AI Knowledge Platform using RAG
-2026  → Implemented hybrid retrieval with BM25 + vector search
-2026  → Added cross-encoder reranking to improve retrieval quality
-2026  → Dockerized backend applications and implemented CI/CD
-2026  → Solved 300+ DSA problems
-2025  → Built full-stack and backend applications
-2024  → GirlScript Summer of Code Contributor
-2024  → Postman API Fundamentals Student Expert
-2024  → Ranked 1162 among 28,000+ GSSoC participants
-....  → National-level Chess Player
-```
-
-
-
-## `$ ./currently-learning`
+## 🏆 Credentials & Milestones
 
 ```bash
-$ learning --active
-
-[██████████████████░░] System Design
-[████████████████░░░░] Distributed Systems
-[███████████████░░░░░] Microservices
-[██████████████░░░░░░] AWS
-[██████████████░░░░░░] Advanced PostgreSQL
-[████████████░░░░░░░░] LLM / AI Engineering
-[████████████░░░░░░░░] Backend Performance
-```
-
----
-
-## `$ cat engineering-principles`
-
-```text
-01. Understand the bottleneck before optimizing.
-
-02. Prefer simple architectures until complexity is justified.
-
-03. APIs should be predictable, observable, and maintainable.
-
-04. Database design is part of application design.
-
-05. Retrieval quality matters as much as generation quality.
-
-06. Measure performance instead of guessing.
-
-07. Build locally.
-    Test automatically.
-    Containerize.
-    Deploy.
-    Monitor.
-    Improve.
-```
-
----
-
-## `$ git status`
-
-```text
-On branch: main
-
-Backend        ✓
-APIs           ✓
-Databases      ✓
-AI Engineering ✓
-Docker         ✓
-CI/CD          ✓
-AWS            ✓
-System Design  → learning
-
-working tree: clean
-mindset: always building
+[✓] AWS Certified Solutions Architect – Associate (SAA-C03)  # In Progress
+[✓] Generative AI with LLMs (DeepLearning.AI) & AI Agents with Python
+[✓] NPTEL Elite Certification — Cloud Computing Concepts
+[✓] GirlScript Summer of Code 2024 — Top 1% Contributor
+[✓] 400+ DSA Problems Solved (LeetCode & GeeksforGeeks)
+[✓] Postman API Fundamentals Student Expert
 ```
 
 ---
 
 <div align="center">
 
-```text
-┌──────────────────────────────────────────────┐
-│                                              │
-│   build → break → debug → optimize → repeat │
-│                                              │
-│   Interested in backend engineering,         │
-│   distributed systems and AI infrastructure. │
-│                                              │
-│   $ exit                                     │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+### 📡 Establish Connection
+
+<a href="https://www.linkedin.com/in/shwetajaiswal2004/">
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" />
+</a>
+<a href="mailto:jaiswalshweta021@gmail.com">
+  <img src="https://img.shields.io/badge/SEND_AN_EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=ff5555" />
+</a>
 
 </div>
