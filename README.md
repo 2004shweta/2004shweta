@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Dark Cloud Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,55:0F172A,100:0369A1&height=180&section=header&text=Shweta%20Jaiswal&fontSize=44&fontColor=F1F5F9&fontAlignY=38&desc=Cloud%20%26%20Infrastructure%20Engineer%20%7C%20AWS%20%E2%80%A2%20Terraform%20%E2%80%A2%20Docker%20%E2%80%A2%20CI%2FCD&descAlignY=63&descSize=16&descColor=38BDF8&animation=fadeIn" alt="Shweta Jaiswal — Cloud & Infrastructure Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,100:0369A1&height=180&section=header&text=Shweta%20Jaiswal&fontSize=44&fontColor=F1F5F9&fontAlignY=38&desc=Cloud%20and%20Infrastructure%20Engineer&descAlignY=63&descSize=16&descColor=38BDF8" alt="Shweta Jaiswal - Cloud Engineer" width="100%" />
 
 <!-- Terminal Typing Line -->
 <a href="https://github.com/2004shweta">
